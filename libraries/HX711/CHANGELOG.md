@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.7.0] - 2026-12-08
+- fix #80, read_median, thanks to LukaAhac
+- update readme.md
+- minor edits
+
+----
 
 ## [0.6.6] - 2026-10-26
 - fix #78, add timeout parameter in read(), thanks to cracksalad

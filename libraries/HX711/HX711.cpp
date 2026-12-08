@@ -1,7 +1,7 @@
 //
 //    FILE: HX711.cpp
 //  AUTHOR: Rob Tillaart
-// VERSION: 0.6.6
+// VERSION: 0.7.0
 //    DATE: 2019-09-04
 // PURPOSE: Arduino library for HX711 24 bit ADC used for load cells.
 //     URL: https://github.com/RobTillaart/HX711_MP
@@ -215,7 +215,7 @@ float HX711::read_median(uint8_t times)
   }
   _insertSort(samples, times);
   if (times & 0x01) return samples[times/2];
-  return (samples[times/2] + samples[times/2 + 1]) / 2;
+  return (samples[times/2 - 1] + samples[times/2]) / 2;
 }
 
 

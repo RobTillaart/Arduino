@@ -16,7 +16,7 @@ Main differences:
 Indicative
 
 
-|  function            |  Bogde 0.7.5  |  HX711 0.6.6  |  notes  |
+|  function            |  Bogde 0.7.5  |  HX711 0.7.0  |  notes  |
 |:---------------------|:-------------:|:-------------:|:-------:|
 |  begin               |       V       |       V       |
 |  reset               |               |       V       |  internal variables

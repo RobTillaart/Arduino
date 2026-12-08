@@ -39,6 +39,10 @@ That's why it is advised to average (median) multiple measurements to reduce the
 Feedback as always is welcome.
 
 
+### Breaking change 0.7.0
+
+Bug #80 is fixed in **read_median()** for even number of samples.
+
 ### Breaking change 0.4.0
 
 The **begin()** function has a new parameter **bool fastProcessor** which is default false.
@@ -46,7 +50,6 @@ It is used to slow down the internal **shiftIn()** to keep clock pulses within t
 specification. For most processors the internal code is "slow enough".
 If the processor can set an IO pin faster than 0.4 us (spec datasheet == 0.2 us),
 the parameter **fastProcessor** must be set to true.
-
 
 ### Breaking change 0.3.0
 
@@ -109,16 +112,16 @@ This is a close "relative" of the HX711 that allows to set the SPS to
 ### Related
 
 HX7xx
-- https://github.com/bogde/HX711
+- https://github.com/bogde/HX711 - the reference
 - https://github.com/bogde/HX711/issues/172 - hx711 module design fault fix
-- https://github.com/RobTillaart/HX710AB
-- https://github.com/RobTillaart/HX711
-- https://github.com/RobTillaart/HX711_MP MP = multipoint calibration version.
-- https://github.com/RobTillaart/HX712 includes battery monitoring
+- https://github.com/RobTillaart/HX710AB - supports 710A and HX710B
+- https://github.com/RobTillaart/HX711 - this librar
+- https://github.com/RobTillaart/HX711_MP - MP = multipoint calibration version.
+- https://github.com/RobTillaart/HX712 - includes battery monitoring
 
 Other
-- https://github.com/RobTillaart/weight  (conversions kg <> stone etc.)
-- https://github.com/RobTillaart/printHelpers engineering and scientific notation.
+- https://github.com/RobTillaart/weight - conversions kg <> stone etc.
+- https://github.com/RobTillaart/printHelpers - engineering and scientific notation.
 
 Discussion about resolution of the ADC
 - https://forum.arduino.cc/t/scale-from-50-kg-to-5000kg-what-adc/1139710

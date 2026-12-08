@@ -5,6 +5,12 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
 
+## [0.4.0] - 2026-12-08
+- fix #16, read_median for even numbers
+- minor edits
+
+----
+
 ## [0.3.6] - 2026-10-28
 - fix #14, sync HX711, add timeout parameter in read()
 - change return type to bool begin() to report the timeout.

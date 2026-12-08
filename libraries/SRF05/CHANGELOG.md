@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
 
+## [0.5.0] - 2026-12-08
+- fix #18, fix read median mode even numbers
+- reduce boards in build-CI
+- minor edits
+
+----
+
 ## [0.4.0] - 2026-03-03
 - fix #16, missing functions
 - minor edits

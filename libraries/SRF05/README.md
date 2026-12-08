@@ -132,10 +132,20 @@ lower than 0.5% compared to the numbers above.
 
 ### Related
 
+Distance sensors
+- https://github.com/RobTillaart/SRF05 - this library
+- https://github.com/RobTillaart/MB1242
+
+Other
+- https://github.com/RobTillaart/lengthConverter
+- https://github.com/RobTillaart/printHelpers - print inches and feet
+
 - https://www.robot-electronics.co.uk/htm/srf05tech.htm Good documentation including how to connect.
 - https://randomnerdtutorials.com/complete-guide-for-ultrasonic-sensor-hc-sr04/ good guide.
 - https://github.com/stoduk/PingSerial  Serial IO with distance sensors e.g. US-100
-- https://github.com/robTillaart/printHelpers - print feet (for feet/sec)
+
+- https://github.com/RobTillaart/US500 - US500 + US4000 underwater distance sensor.
+- https://github.com/RobTillaart/A02YYUW - Serial distance sensor.
 
 
 ## Interface

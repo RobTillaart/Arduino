@@ -1,7 +1,7 @@
 //
 //    FILE: SRF05.cpp
 //  AUTHOR: Rob Tillaart
-// VERSION: 0.4.0
+// VERSION: 0.5.0
 //    DATE: 2021-05-17
 // PURPOSE: Arduino library for the SRF05 distance sensor (and compatibles)
 //     URL: https://github.com/RobTillaart/SRF05
@@ -146,7 +146,7 @@ uint32_t SRF05::getTime()
       }
       _insertSort(samples, _count);
       if (_count & 0x01) return samples[_count / 2];
-      return (samples[(_count + 1) / 2] + samples[_count / 2]) / 2;
+      return (samples[(_count - 1) / 2] + samples[_count / 2]) / 2;
     }
 
     case SRF05_MODE_RUN_AVERAGE:

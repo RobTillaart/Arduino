@@ -60,16 +60,16 @@ Feedback as always is welcome.
 ### Related
 
 HX7xx
-- https://github.com/bogde/HX711
+- https://github.com/bogde/HX711 - the reference
 - https://github.com/bogde/HX711/issues/172 - hx711 module design fault fix
-- https://github.com/RobTillaart/HX710AB
+- https://github.com/RobTillaart/HX710AB - supports 710A and HX710B
 - https://github.com/RobTillaart/HX711
-- https://github.com/RobTillaart/HX711_MP MP = multipoint calibration version.
-- https://github.com/RobTillaart/HX712 includes battery monitoring
+- https://github.com/RobTillaart/HX711_MP - MP = multipoint calibration version.
+- https://github.com/RobTillaart/HX712 - includes battery monitoring
 
 Other
-- https://github.com/RobTillaart/weight  (conversions kg <> stone etc.)
-- https://github.com/RobTillaart/printHelpers engineering and scientific notation.
+- https://github.com/RobTillaart/weight - conversions kg <> stone etc.
+- https://github.com/RobTillaart/printHelpers - engineering and scientific notation.
 
 Discussion about resolution of the ADC
 - https://forum.arduino.cc/t/scale-from-50-kg-to-5000kg-what-adc/1139710

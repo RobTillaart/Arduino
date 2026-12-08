@@ -1,7 +1,7 @@
 //
 //    FILE: HX712.cpp
 //  AUTHOR: Rob Tillaart
-// VERSION: 0.1.1
+// VERSION: 0.2.0
 //    DATE: 2026-03-30
 // PURPOSE: Arduino library for HX712 load cells
 //     URL: https://github.com/RobTillaart/HX712
@@ -222,7 +222,7 @@ float HX712::read_median(uint8_t times)
   }
   _insertSort(samples, times);
   if (times & 0x01) return samples[times/2];
-  return (samples[times/2] + samples[times/2 + 1]) / 2;
+  return (samples[times/2 - 1] + samples[times/2]) / 2;
 }
 
 

@@ -2,7 +2,7 @@
 //
 //    FILE: HX712.h
 //  AUTHOR: Rob Tillaart
-// VERSION: 0.1.1
+// VERSION: 0.2.0
 //    DATE: 2026-03-30
 // PURPOSE: Arduino library for HX712 load cells
 //     URL: https://github.com/RobTillaart/HX712
@@ -11,7 +11,7 @@
 
 #include "Arduino.h"
 
-#define HX712_LIB_VERSION               (F("0.1.1"))
+#define HX712_LIB_VERSION               (F("0.2.0"))
 
 
 const uint8_t HX712_AVERAGE_MODE = 0x00;
